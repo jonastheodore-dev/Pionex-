@@ -1,0 +1,6 @@
+{
+  "name": "Pionex Triangular Arbitrage Bot",
+  "description": "Production real-time triangular arbitrage scanner, market-data streaming engine, and opportunity logger for Pionex exchange.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
